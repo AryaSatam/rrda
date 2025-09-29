@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Manage Teachers</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="icon" href="assets/favicon.ico" />
+</head>
+<body>
+  <header class="site-header">
+    <a class="logo" href="index.html#home" aria-label="Home">
+      <span class="logo-mark">◆</span>
+      <span class="logo-text">Rhythm Riders</span>
+    </a>
+    <nav id="primary-nav" class="nav">
+      <a class="btn btn-primary" href="index.html#contact">Enroll Now</a>
+    </nav>
+  </header>
+
+  <main class="container section">
+    <h1>Manage Teachers</h1>
+
+    <div class="card">
+      <div class="card-body">
+        <h3>Add / Update Teacher</h3>
+        <form id="teacherForm" class="contact-form" novalidate>
+          <input type="hidden" id="teacherId" />
+          <div class="form-row"><label for="teacherName">Name</label><input id="teacherName" required /></div>
+          <div class="form-row"><label for="teacherEmail">Email</label><input id="teacherEmail" type="email" required /></div>
+          <div class="form-row"><label for="teacherPhone">Phone</label><input id="teacherPhone" type="tel" pattern="[0-9]{10}" required /></div>
+          <div class="card-actions">
+            <button type="submit" class="btn btn-primary">Save</button>
+            <button type="button" id="resetTeacher" class="btn btn-ghost">Reset</button>
+          </div>
+        </form>
+      </div>
+    </div>
+
+    <div class="card" style="margin-top:12px;">
+      <div class="card-body">
+        <h3>Teachers</h3>
+        <table id="teachersTable" style="width:100%; border-collapse: collapse;">
+          <thead><tr><th>Name</th><th>Email</th><th>Phone</th><th>Actions</th></tr></thead>
+          <tbody></tbody>
+        </table>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <a href="index.html#home" class="back-to-top">Back to Home ↑</a>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

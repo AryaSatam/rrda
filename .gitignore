@@ -1,0 +1,86 @@
+# Visual Studio
+.vs/
+
+# Build results
+[Bb]in/
+[Oo]bj/
+[Ll]og/
+[Tt]est[Rr]esult*/
+
+# NuGet
+*.nupkg
+*.snupkg
+.nuget/
+packages/
+project.lock.json
+project.assets.json
+**/packages/*
+!**/packages/build/
+
+# Rider
+.idea/
+*.sln.iml
+
+# User-specific
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# OS files
+[Dd]esktop.ini
+[Tt]humbs.db
+$RECYCLE.BIN/
+
+# Resharper
+_ReSharper*/
+*.[Rr]e[Ss]harper
+
+# JetBrains caches
+**/.idea/**/shelf/
+**/.idea/**/workspace.xml
+**/.idea/**/contentModel.xml
+
+# VS Code
+.vscode/
+
+# ASP.NET/Entity Framework
+App_Data/
+aspnet_client/
+
+# Publish outputs
+[Pp]ublish*/
+**/wwwroot/dist/
+
+# Dotnet
+*.dll
+*.exe
+*.pdb
+*.cache
+*.config
+*.db
+*.mdb
+*.log
+*.bak
+*.tmp
+*.obj
+*.o
+*.a
+*.so
+*.dylib
+*.swp
+
+# Test coverage
+coverage/
+*.coverage
+*.coveragexml
+TestResults/
+
+# Node (if present in subprojects)
+node_modules/
+
+# Others
+*.local.settings.json
+secrets.json
+.env
+.env.*

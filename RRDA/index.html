@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="Rhythm Riders Dance Academy – Classes, Schedule, Fees, and Enrollment" />
+  <title>Rhythm Riders Dance Academy</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="icon" href="assets/favicon.ico" />
+</head>
+<body>
+  <header class="site-header">
+    <a class="logo" href="#home" aria-label="Home">
+      <span class="logo-mark">◆</span>
+      <span class="logo-text">Rhythm Riders</span>
+    </a>
+    <button class="menu-toggle" aria-expanded="false" aria-controls="primary-nav" aria-label="Toggle navigation">
+      <span class="bar"></span>
+      <span class="bar"></span>
+      <span class="bar"></span>
+    </button>
+    <nav id="primary-nav" class="nav">
+      <a class="btn btn-primary" href="#contact">Enroll Now</a>
+    </nav>
+    <div class="nav-right">
+      <button id="profileToggle" class="profile-btn" aria-haspopup="menu" aria-expanded="false" aria-controls="profileMenu" aria-label="Profile">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <path d="M12 12c2.761 0 5-2.239 5-5s-2.239-5-5-5-5 2.239-5 5 2.239 5 5 5 5Zm0 2c-4.418 0-8 2.239-8 5v1h16v-1c0-2.761-3.582-5-8-5Z" fill="currentColor"/>
+        </svg>
+      </button>
+      <aside id="profileMenu" class="profile-menu" role="menu" aria-labelledby="profileToggle" hidden>
+        <a href="me.html" role="menuitem" tabindex="-1">View Profile</a>
+        <a href="me.html" role="menuitem" tabindex="-1">Edit Profile</a>
+        <button id="logoutBtn" class="menu-item" role="menuitem" tabindex="-1">Logout</button>
+      </aside>
+    </div>
+  </header>
+
+  <main id="home">
+    <section class="hero container">
+      <div class="hero-text">
+        <h1>Move with <span class="accent">Rhythm Riders</span></h1>
+        <p class="lead">Dance classes for all ages — Bollywood, Hip‑Hop, Contemporary and more. Learn, perform, and grow with our expert instructors.</p>
+        <div class="cta">
+          <a class="btn btn-primary" href="#classes">View Classes</a>
+          <a class="btn btn-ghost" href="#contact">Enroll Now</a>
+        </div>
+        <ul class="social">
+          <li><a href="#contact" aria-label="Email">Email</a></li>
+          <li><a href="#contact" aria-label="Phone">Call/WhatsApp</a></li>
+          <li><a href="#contact" aria-label="Location">Visit Studio</a></li>
+        </ul>
+      </div>
+      <div class="hero-media">
+        <img src="assets/profile.jpg" alt="Rhythm Riders Dance Academy" />
+      </div>
+    </section>
+
+    <!-- Dance Academy Management System -->
+    <section id="app" class="section container">
+      <h2>Academy Management</h2>
+      <div class="grid">
+        <article class="card">
+          <div class="card-body">
+            <h3>Batch Details</h3>
+            <p>Explore batches and schedules. Click below to view details.</p>
+            <div class="card-actions">
+              <a class="btn btn-small btn-primary" href="batches.html">Open</a>
+            </div>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-body">
+            <h3>Own Details</h3>
+            <p>Update your profile: name, email, age, phone.</p>
+            <div class="card-actions">
+              <a class="btn btn-small btn-primary" href="me.html">Open</a>
+            </div>
+          </div>
+        </article>
+        <article class="card student-only">
+          <div class="card-body">
+            <h3>Status</h3>
+            <p>View attendance summary and cover‑up prompts.</p>
+            <div class="card-actions">
+              <a class="btn btn-small btn-primary" href="status.html">Open</a>
+            </div>
+          </div>
+        </article>
+        <article class="card student-only">
+          <div class="card-body">
+            <h3>Payment History</h3>
+            <p>Check past payments and make a new payment.</p>
+            <div class="card-actions">
+              <a class="btn btn-small btn-primary" href="payments.html">Open</a>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    
+
+    <section id="classes" class="section container">
+      <h2>Classes & Schedule</h2>
+      <div class="grid projects-grid">
+        <article class="card">
+          <div class="card-body">
+            <h3>Kids Beginners (6–12)</h3>
+            <p>Foundations in rhythm and movement with fun routines. Sat–Sun, 10:00–11:00 AM.</p>
+            <div class="card-actions">
+              <a class="btn btn-small" href="#contact">Enroll</a>
+            </div>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-body">
+            <h3>Teens & Adults Hip‑Hop</h3>
+            <p>Grooves, isolations, and choreography. Tue & Thu, 7:00–8:00 PM.</p>
+            <div class="card-actions">
+              <a class="btn btn-small" href="#contact">Enroll</a>
+            </div>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-body">
+            <h3>Contemporary</h3>
+            <p>Technique, flow, and expression. Wed & Fri, 7:00–8:00 PM.</p>
+            <div class="card-actions">
+              <a class="btn btn-small" href="#contact">Enroll</a>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="fees" class="section container">
+      <h2>Fees & Packages</h2>
+      <div class="grid projects-grid">
+        <article class="card">
+          <div class="card-body">
+            <h3>Monthly</h3>
+            <p>4–8 classes/month depending on batch. From ₹1,999/month.</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-body">
+            <h3>Quarterly</h3>
+            <p>Best value. Save up to 15% on fees. Limited seats.</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-body">
+            <h3>Drop‑in / Trial</h3>
+            <p>First class free for new students. Then ₹399 per class.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="contact" class="section container">
+      <h2>Contact</h2>
+      <form class="contact-form" name="contact" method="POST" netlify>
+        <input type="hidden" name="form-name" value="contact" />
+        <div class="form-row">
+          <label for="name">Name</label>
+          <input id="name" name="name" type="text" required />
+        </div>
+        <div class="form-row">
+          <label for="email">Email</label>
+          <input id="email" name="email" type="email" required />
+        </div>
+        <div class="form-row">
+          <label for="message">Message</label>
+          <textarea id="message" name="message" rows="5" required></textarea>
+        </div>
+        <button class="btn btn-primary" type="submit">Send</button>
+      </form>
+    </section>
+  </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <p>© <span id="year"></span> Rhythm Riders Dance Academy. All rights reserved.</p>
+        <a href="#home" class="back-to-top">Back to top ↑</a>
+      </div>
+    </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

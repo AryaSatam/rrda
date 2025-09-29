@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Admin Login</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="icon" href="assets/favicon.ico" />
+</head>
+<body>
+  <header class="site-header">
+    <a class="logo" href="index.html#home" aria-label="Home">
+      <span class="logo-mark">◆</span>
+      <span class="logo-text">Rhythm Riders</span>
+    </a>
+  </header>
+
+  <main class="container section">
+    <h1>Admin Login</h1>
+    <p class="muted">Sign in with your admin email and password.</p>
+    <form id="adminLoginForm" class="contact-form" novalidate>
+      <div class="form-row">
+        <label for="adminEmail">Email</label>
+        <input id="adminEmail" type="email" required />
+      </div>
+      <div class="form-row">
+        <label for="adminPassword">Password</label>
+        <input id="adminPassword" type="password" minlength="4" required />
+      </div>
+      <div class="card-actions">
+        <a class="btn btn-ghost" href="index.html#home">Cancel</a>
+        <button class="btn btn-primary" type="submit">Login</button>
+      </div>
+    </form>
+    <p class="muted" style="margin-top:10px;">Note: CSRF cookie is set automatically. If you run into issues, refresh this page and try again.</p>
+  </main>
+
+  <script src="admin-auth.js"></script>
+</body>
+</html>

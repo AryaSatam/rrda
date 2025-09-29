@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Payment History</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="icon" href="assets/favicon.ico" />
+</head>
+<body>
+  <header class="site-header">
+    <a class="logo" href="index.html#home" aria-label="Home">
+      <span class="logo-mark">◆</span>
+      <span class="logo-text">Rhythm Riders</span>
+    </a>
+    <nav id="primary-nav" class="nav">
+      <a class="btn btn-primary" href="index.html#contact">Enroll Now</a>
+    </nav>
+  </header>
+
+  <main class="container section">
+    <h1>Payment History</h1>
+
+    <div class="role-switcher">
+      <label for="roleSelect">Viewing as:</label>
+      <select id="roleSelect">
+        <option value="student">Student</option>
+        <option value="guest">Guest</option>
+      </select>
+    </div>
+
+    <div class="tabs" role="tablist">
+      <a class="tab-btn" href="batches.html">Batch Details</a>
+      <a class="tab-btn" href="me.html">Own Details</a>
+      <a class="tab-btn student-only" href="status.html">Status</a>
+      <a class="tab-btn active student-only" href="payments.html">Payment History</a>
+    </div>
+
+    <div class="card">
+      <div class="card-body">
+        <h3>Payment Summary</h3>
+        <div class="grid">
+          <div>
+            <p>Name: <strong id="phName">—</strong></p>
+            <p>Last payment date: <strong id="phLastDate">—</strong></p>
+            <p>Last payment amount: <strong id="phLastAmount">—</strong></p>
+            <p>Next payment date: <strong id="phNextDate">—</strong></p>
+            <p>Collected fine total: <strong id="phFine">₹0</strong></p>
+          </div>
+          <div class="card-actions">
+            <a href="batches.html" class="btn btn-small btn-ghost">Back</a>
+            <a href="payment.html" class="btn btn-small btn-primary">Payment</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <a href="index.html#home" class="back-to-top">Back to Home ↑</a>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Status</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="icon" href="assets/favicon.ico" />
+</head>
+<body>
+  <header class="site-header">
+    <a class="logo" href="index.html#home" aria-label="Home">
+      <span class="logo-mark">◆</span>
+      <span class="logo-text">Rhythm Riders</span>
+    </a>
+    <nav id="primary-nav" class="nav">
+      <a class="btn btn-primary" href="index.html#contact">Enroll Now</a>
+    </nav>
+  </header>
+
+  <main class="container section">
+    <h1>Status</h1>
+
+    <div class="role-switcher">
+      <label for="roleSelect">Viewing as:</label>
+      <select id="roleSelect">
+        <option value="student">Student</option>
+        <option value="guest">Guest</option>
+      </select>
+    </div>
+
+    <div class="tabs" role="tablist">
+      <a class="tab-btn" href="batches.html">Batch Details</a>
+      <a class="tab-btn" href="me.html">Own Details</a>
+      <a class="tab-btn active student-only" href="status.html">Status</a>
+      <a class="tab-btn student-only" href="payments.html">Payment History</a>
+    </div>
+
+    <div class="card">
+      <div class="card-body">
+        <h3>Attendance</h3>
+        <p>Total sessions attended: <strong id="attended">0</strong></p>
+        <p>Total sessions conducted: <strong id="conducted">0</strong></p>
+        <button id="simulateSession" class="btn btn-small">Mark One Session Attended</button>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <a href="index.html#home" class="back-to-top">Back to Home ↑</a>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

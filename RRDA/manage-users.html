@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Manage Users (Admin)</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="icon" href="assets/favicon.ico" />
+</head>
+<body>
+  <header class="site-header">
+    <a class="logo" href="index.html#home" aria-label="Home">
+      <span class="logo-mark">◆</span>
+      <span class="logo-text">Rhythm Riders</span>
+    </a>
+    <nav id="primary-nav" class="nav">
+      <a class="btn btn-primary" href="index.html#contact">Enroll Now</a>
+    </nav>
+    <div class="nav-right">
+      <button id="profileToggle" class="profile-btn" aria-haspopup="menu" aria-expanded="false" aria-controls="profileMenu" aria-label="Profile">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <path d="M12 12c2.761 0 5-2.239 5-5s-2.239-5-5-5-5 2.239-5 5 2.239 5 5 5 5Zm0 2c-4.418 0-8 2.239-8 5v1h16v-1c0-2.761-3.582-5-8-5Z" fill="currentColor"/>
+        </svg>
+      </button>
+      <aside id="profileMenu" class="profile-menu" role="menu" aria-labelledby="profileToggle" hidden>
+        <a href="me.html" role="menuitem" tabindex="-1">View Profile</a>
+        <a href="me.html" role="menuitem" tabindex="-1">Edit Profile</a>
+        <button id="logoutBtn" class="menu-item" role="menuitem" tabindex="-1">Logout</button>
+      </aside>
+    </div>
+  </header>
+
+  <main class="container section">
+    <h1>Manage Users</h1>
+    <p class="muted">Admin-only. View, search, filter, and manage all users.</p>
+
+    <section class="card" style="margin-bottom:16px;">
+      <div class="card-body">
+        <h3>Statistics</h3>
+        <div class="grid" style="grid-template-columns: repeat(4, minmax(120px,1fr));">
+          <div class="chip">Total: <strong id="statTotal">0</strong></div>
+          <div class="chip">Active: <strong id="statActive">0</strong></div>
+          <div class="chip">Instructors: <strong id="statInstructors">0</strong></div>
+          <div class="chip">Students: <strong id="statStudents">0</strong></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="card" style="margin-bottom:16px;">
+      <div class="card-body">
+        <div class="grid" style="grid-template-columns: 1.5fr 1fr 1fr 120px; align-items:end;">
+          <div class="form-row">
+            <label for="searchInput">Search</label>
+            <input id="searchInput" type="text" placeholder="Search by name or email" />
+          </div>
+          <div class="form-row">
+            <label for="roleFilter">Role</label>
+            <select id="roleFilter">
+              <option value="">All</option>
+              <option value="admin">Admin</option>
+              <option value="instructor">Instructor</option>
+              <option value="student">Student</option>
+            </select>
+          </div>
+          <div class="form-row">
+            <label for="statusFilter">Status</label>
+            <select id="statusFilter">
+              <option value="">All</option>
+              <option value="active">Active</option>
+              <option value="inactive">Inactive</option>
+            </select>
+          </div>
+          <div>
+            <button id="refreshBtn" class="btn btn-primary btn-small" style="width:100%;">Refresh</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="grid" id="usersGrid" style="grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));"></section>
+
+    <div class="card-actions" style="margin-top:12px;">
+      <button id="prevPage" class="btn btn-ghost btn-small">Prev</button>
+      <button id="nextPage" class="btn btn-ghost btn-small">Next</button>
+      <span class="muted" id="pageInfo"></span>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <a href="index.html#home" class="back-to-top">Back to Home ↑</a>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+  <script src="admin.js"></script>
+</body>
+</html>

@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Own Details</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="icon" href="assets/favicon.ico" />
+</head>
+<body>
+  <header class="site-header">
+    <a class="logo" href="index.html#home" aria-label="Home">
+      <span class="logo-mark">◆</span>
+      <span class="logo-text">Rhythm Riders</span>
+    </a>
+    <nav id="primary-nav" class="nav">
+      <a class="btn btn-primary" href="index.html#contact">Enroll Now</a>
+    </nav>
+  </header>
+
+  <main class="container section">
+    <h1>Own Details</h1>
+
+    <div id="profileState" class="role-switcher" aria-live="polite" aria-atomic="true" hidden>
+      <span id="profileLoading">Loading profile…</span>
+      <span id="profileError" class="hidden" role="alert"></span>
+    </div>
+
+    <div class="role-switcher">
+      <label for="roleSelect">Viewing as:</label>
+      <select id="roleSelect">
+        <option value="student">Student</option>
+        <option value="guest">Guest</option>
+      </select>
+    </div>
+
+    <div class="tabs" role="tablist">
+      <a class="tab-btn" href="batches.html">Batch Details</a>
+      <a class="tab-btn active" href="me.html">Own Details</a>
+      <a class="tab-btn student-only" href="status.html">Status</a>
+      <a class="tab-btn student-only" href="payments.html">Payment History</a>
+    </div>
+
+    <div class="tabs" role="toolbar" aria-label="Profile actions">
+      <button id="editProfile" type="button" class="btn btn-ghost">Edit</button>
+      <button id="cancelEdit" type="button" class="btn btn-ghost hidden">Cancel</button>
+      <button id="saveProfile" type="button" class="btn btn-primary hidden">Save</button>
+    </div>
+
+    <form id="profileForm" class="contact-form" novalidate>
+      <div class="form-row">
+        <label for="userName">Name</label>
+        <input id="userName" name="name" type="text" required />
+      </div>
+      <div class="form-row">
+        <label for="userEmail">Email</label>
+        <input id="userEmail" name="email" type="email" required />
+      </div>
+      <div class="form-row">
+        <label for="userAge">Age</label>
+        <input id="userAge" name="age" type="number" min="1" max="120" required />
+      </div>
+      <div class="form-row">
+        <label for="userPhone">Phone number</label>
+        <input id="userPhone" name="phone" type="tel" pattern="[0-9]{10}" required />
+      </div>
+      <div class="form-row">
+        <label for="userAdmissionStatus">Admission Status</label>
+        <select id="userAdmissionStatus" name="admissionStatus" required>
+          <option value="enquiry">Enquiry</option>
+          <option value="admitted">Admitted</option>
+        </select>
+      </div>
+      <div class="form-row admission-only hidden">
+        <label for="userBatch">Batch</label>
+        <select id="userBatch" name="batchId">
+          <option value="">Select a batch…</option>
+        </select>
+      </div>
+      <div class="form-row admission-only hidden">
+        <label for="userAdmissionDate">Admission Date</label>
+        <input id="userAdmissionDate" name="admissionDate" type="date" />
+      </div>
+      <div class="form-row">
+        <label for="guardianName">Guardian Name</label>
+        <input id="guardianName" name="guardianName" type="text" />
+      </div>
+      <div class="form-row">
+        <label for="address">Address</label>
+        <textarea id="address" name="address" rows="3"></textarea>
+      </div>
+      <div class="form-row">
+        <button class="btn btn-primary" type="submit">Save</button>
+      </div>
+    </form>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <a href="index.html#home" class="back-to-top">Back to Home ↑</a>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

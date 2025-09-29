@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Make a Payment</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="icon" href="assets/favicon.ico" />
+</head>
+<body>
+  <header class="site-header">
+    <a class="logo" href="index.html#home" aria-label="Home">
+      <span class="logo-mark">◆</span>
+      <span class="logo-text">Rhythm Riders</span>
+    </a>
+    <nav id="primary-nav" class="nav">
+      <a class="btn btn-primary" href="index.html#contact">Enroll Now</a>
+    </nav>
+    <div class="nav-right">
+      <button id="profileToggle" class="profile-btn" aria-haspopup="true" aria-expanded="false" aria-label="Profile">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <path d="M12 12c2.761 0 5-2.239 5-5s-2.239-5-5-5-5 2.239-5 5 2.239 5 5 5Zm0 2c-4.418 0-8 2.239-8 5v1h16v-1c0-2.761-3.582-5-8-5Z" fill="currentColor"/>
+        </svg>
+      </button>
+      <div id="profileMenu" class="profile-menu" hidden>
+        <a href="me.html">View Profile</a>
+        <a href="me.html">Edit Profile</a>
+        <button id="logoutBtn" class="menu-item">Logout</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container section">
+    <h1>Make a Payment</h1>
+
+    <form id="paymentForm" class="contact-form" novalidate>
+      <div class="form-row">
+        <label for="payDate">Date of payment</label>
+        <input id="payDate" type="date" required />
+      </div>
+      <div class="form-row">
+        <label for="payAmount">Amount (₹)</label>
+        <input id="payAmount" type="number" min="0" step="1" required />
+      </div>
+      <div class="form-row">
+        <label for="payReceipt">Upload receipt image</label>
+        <input id="payReceipt" type="file" accept="image/*" />
+      </div>
+      <div class="form-row">
+        <label for="txLast4">Transaction ID (last 4 digits)</label>
+        <input id="txLast4" type="text" pattern="[0-9]{4}" maxlength="4" required />
+      </div>
+      <div class="card-actions">
+        <a href="payments.html" class="btn btn-ghost">Cancel</a>
+        <button type="submit" class="btn btn-primary">Save</button>
+      </div>
+    </form>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <a href="index.html#home" class="back-to-top">Back to Home ↑</a>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

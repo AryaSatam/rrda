@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Login</title>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="icon" href="assets/favicon.ico" />
+</head>
+  <body>
+  <header class="site-header">
+    <a class="logo" href="index.html#home" aria-label="Home">
+      <span class="logo-mark">◆</span>
+      <span class="logo-text">Rhythm Riders</span>
+    </a>
+    <nav id="primary-nav" class="nav">
+      <a class="btn btn-primary" href="index.html#contact">Enroll Now</a>
+    </nav>
+    <div class="nav-right">
+      <button id="profileToggle" class="profile-btn" aria-haspopup="menu" aria-expanded="false" aria-controls="profileMenu" aria-label="Profile">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <path d="M12 12c2.761 0 5-2.239 5-5s-2.239-5-5-5-5 2.239-5 5 2.239 5 5 5 5Zm0 2c-4.418 0-8 2.239-8 5v1h16v-1c0-2.761-3.582-5-8-5Z" fill="currentColor"/>
+        </svg>
+      </button>
+      <aside id="profileMenu" class="profile-menu" role="menu" aria-labelledby="profileToggle" hidden>
+        <a href="me.html" role="menuitem" tabindex="-1">View Profile</a>
+        <a href="me.html" role="menuitem" tabindex="-1">Edit Profile</a>
+        <button id="logoutBtn" class="menu-item" role="menuitem" tabindex="-1">Logout</button>
+      </aside>
+    </div>
+  </header>
+
+  <main class="container section">
+    <h1 id="authTitle">Login</h1>
+    <p class="muted" id="authHint">Log in to load and save your details.</p>
+
+    <form id="loginForm" class="contact-form" novalidate>
+      <div class="form-row" id="roleRow">
+        <label for="loginRole">User Type</label>
+        <select id="loginRole" required>
+          <option value="student" selected>Student</option>
+          <option value="instructor">Instructor</option>
+          <option value="admin">Admin</option>
+      </select>
+      </div>
+      <div class="form-row">
+        <label for="loginEmail">Email</label>
+        <input id="loginEmail" type="email" required />
+      </div>
+      <div class="form-row">
+        <label for="loginPassword">Password</label>
+        <input id="loginPassword" type="password" minlength="4" required />
+      </div>
+      <div class="card-actions">
+        <a href="index.html" class="btn btn-ghost">Cancel</a>
+        <button type="button" id="toggleSignup" class="btn btn-ghost">Sign Up</button>
+        <button type="submit" class="btn btn-primary" id="authSubmit">Login</button>
+      </div>
+    </form>
+
+    <!-- Signup Form -->
+    <form id="signupForm" class="contact-form hidden" novalidate>
+      <div class="form-row">
+        <label for="regName">Name</label>
+        <input id="regName" type="text" required aria-describedby="regNameHint" />
+        <small id="regNameHint" class="muted" aria-live="polite"></small>
+      </div>
+      <div class="form-row">
+        <label for="regPhone">Phone</label>
+        <input id="regPhone" type="tel" pattern="[0-9]{10}" maxlength="10" required aria-describedby="regPhoneHint" />
+        <small id="regPhoneHint" class="muted" aria-live="polite"></small>
+      </div>
+      <div class="form-row">
+        <label for="regEmail">Email</label>
+        <input id="regEmail" type="email" required aria-describedby="regEmailHint" />
+        <small id="regEmailHint" class="muted" aria-live="polite"></small>
+      </div>
+      <div class="form-row">
+        <label for="regPassword">Password</label>
+        <input id="regPassword" type="password" minlength="8" required aria-describedby="regPassHint" />
+        <small id="regPassHint" class="muted" aria-live="polite">At least 8 chars, with a number.</small>
+      </div>
+      <div class="form-row">
+        <label for="regConfirm">Confirm Password</label>
+        <input id="regConfirm" type="password" minlength="8" required aria-describedby="regConfirmHint" />
+        <small id="regConfirmHint" class="muted" aria-live="polite"></small>
+      </div>
+      <div class="form-row">
+        <label for="regRole">User Type</label>
+        <select id="regRole" required aria-describedby="regRoleHint"></select>
+        <small id="regRoleHint" class="muted" aria-live="polite"></small>
+      </div>
+      <div class="card-actions">
+        <button type="button" id="backToLogin" class="btn btn-ghost">Back to Login</button>
+        <button type="submit" class="btn btn-primary">Create Account</button>
+      </div>
+    </form>
+
+    <!-- Admin confirmation modal -->
+    <dialog id="adminConfirmDialog">
+      <form method="dialog" class="contact-form">
+        <h3>Confirm Admin Account</h3>
+        <p class="muted">Admin has full control: manage users, roles, and sensitive settings. Only one admin can exist. Continue creating an admin account?</p>
+        <div class="card-actions">
+          <button value="cancel" class="btn btn-ghost">Cancel</button>
+          <button value="confirm" class="btn btn-primary">Yes, Continue</button>
+        </div>
+      </form>
+    </dialog>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <a href="index.html#home" class="back-to-top">Back to Home ↑</a>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
